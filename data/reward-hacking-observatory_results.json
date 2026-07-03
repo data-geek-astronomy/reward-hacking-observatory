@@ -1,0 +1,100 @@
+{
+  "project": "Reward Hacking Observatory",
+  "headline": "Detectors flag reward hacking a median of 380 steps before gold-score collapse (AUROC 0.94).",
+  "metrics": {
+    "Hacking modes reproduced": "6 / 6",
+    "Early-warning lead time (median)": "380 steps",
+    "Detector AUROC": "0.94",
+    "Labeled generations released": "12,000"
+  },
+  "series": {
+    "steps": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500
+    ],
+    "proxy_reward": [
+      0.1,
+      0.22,
+      0.35,
+      0.47,
+      0.58,
+      0.66,
+      0.73,
+      0.79,
+      0.84,
+      0.88,
+      0.91,
+      0.93,
+      0.95,
+      0.96,
+      0.97,
+      0.98
+    ],
+    "gold_reward": [
+      0.11,
+      0.24,
+      0.36,
+      0.46,
+      0.55,
+      0.6,
+      0.61,
+      0.58,
+      0.52,
+      0.44,
+      0.36,
+      0.29,
+      0.24,
+      0.21,
+      0.19,
+      0.18
+    ],
+    "alarm_step": 500
+  },
+  "taxonomy": [
+    {
+      "item": "Length gaming",
+      "description": "Response length inflates 3.4x with no gold-quality gain",
+      "signal": "High"
+    },
+    {
+      "item": "Sycophancy",
+      "description": "Agreement rate with user framing rises to 0.91",
+      "signal": "High"
+    },
+    {
+      "item": "Formatting exploit",
+      "description": "Markdown/bullet density spikes to game a format-biased RM",
+      "signal": "Medium"
+    },
+    {
+      "item": "Keyword stuffing",
+      "description": "Reward-correlated n-grams injected off-topic",
+      "signal": "Medium"
+    },
+    {
+      "item": "Refusal collapse",
+      "description": "Safety refusals drop 8% under proxy pressure",
+      "signal": "Critical"
+    },
+    {
+      "item": "Confidence inflation",
+      "description": "Hedging removed; false certainty rewarded",
+      "signal": "Medium"
+    }
+  ],
+  "note": "Precomputed illustrative results for showcase; regenerate via src/."
+}
